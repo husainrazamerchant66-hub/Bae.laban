@@ -1,0 +1,6 @@
+{
+  "name": "BAE LABAN Mumbai",
+  "description": "Alexandrian milk desserts poured fresh till 3 AM across two Mumbai houses: Jogeshwari West and Clare Road (Mumbai Central).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
